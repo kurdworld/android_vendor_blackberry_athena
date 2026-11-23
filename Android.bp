@@ -5,7 +5,6 @@
 soong_namespace {
     imports: [
         "device/blackberry/sdm660-common",
-        "hardware/qcom-caf/msm8998",
         "hardware/qcom-caf/wlan",
         "vendor/blackberry/sdm660-common",
     ],
